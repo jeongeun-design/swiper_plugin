@@ -1,0 +1,82 @@
+#top_btn {
+    background-color: #fff;
+    display: block;
+    width: 50px; text-align: center;
+    line-height: 50px;
+    position: fixed; bottom:30px; right: 30px; z-index: 111;
+    border-radius: 50%;
+    font-weight: 600;
+}
+header {
+    height: 60px;
+    position: fixed; width: 100%; left: 0; top: 0; z-index: 100;
+    background-color: rgba(255,255,255,0.7);
+}
+header nav {padding-left: 60px;}
+header nav a {
+    display: inline-block;
+    /* background-color: antiquewhite; */
+    line-height: 60px;
+    margin-left: 24px;
+}
+#wrap {
+    min-width: 1800px;
+    height: 100vh;
+}
+#wrap .swiper-wrapper {}
+#wrap .swiper-wrapper .swiper-slide {}
+#wrap .swiper-wrapper .swiper-slide h1 {
+    text-align: center; 
+    font-size: 2rem; 
+    font-weight: 700px; 
+    color: #fff;
+    margin: 100px 0 30px;
+}
+#wrap .swiper-wrapper .intro {
+    background-color: gray;
+}
+#wrap .swiper-wrapper .profile {
+    background-color: blueviolet;
+}
+#wrap .swiper-wrapper .project1 {
+    background-color: darkslategray;
+}
+#wrap .swiper-wrapper .project2 {
+    background-color: burlywood;
+}
+#wrap .swiper-wrapper .project1 .group {
+    position: relative; width: max-content; margin: 0 auto;
+}
+#wrap .swiper-wrapper .project1 .group .web {
+    width: 600px; height: 400px; background-color: green; 
+    margin: 0 auto;
+}
+#wrap .swiper-wrapper .project1 .group .web .swiper-wrapper {}
+#wrap .swiper-wrapper .project1 .group .web .swiper-wrapper .swiper-slide {}
+#wrap .swiper-wrapper .project1 .group .web .swiper-wrapper .slide1 {background-color: lightyellow;}
+#wrap .swiper-wrapper .project1 .web .swiper-wrapper .slide2 {background-color: lightpink;}
+#wrap .swiper-wrapper .project1 .web .swiper-wrapper .slide3 {background-color: lightcyan;}
+#wrap .swiper-wrapper .project1 .web .swiper-wrapper .slide4 {background-color: lightgoldenrodyellow;}
+#wrap .swiper-wrapper .project1 .web .swiper-wrapper .slide5 {background-color: linen;}
+#wrap .swiper-wrapper .project1 .web .swiper-wrapper .slide6 {background-color: lightgray;}
+#wrap .swiper-wrapper .project1 .web + .web_page {
+    /* background-color: yellow; */
+    /* transform: scale(1.5); */
+    /* absolute(기본내장) */
+    left: -40px; bottom: 0px; text-align: left;
+}
+#wrap .swiper-wrapper .project1 .web + .web_page {}
+#wrap .swiper-wrapper .project1 .web + .web_page .swiper-pagination-current {color: lightpink; font-size: 1.5rem;}
+#wrap .swiper-wrapper .project1 .web + .web_page .swiper-pagination-total {color: hotpink;}
+#wrap .swiper-wrapper .project2 {}
+#wrap .swiper-wrapper .graphic_group {margin: 0 auto; width: max-content; height: 400px; position: relative;}
+#wrap .swiper-wrapper .graphic_group .graphic {width: 600px; height: 400px;}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper {}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper .swiper-slide {}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper .slide1 {background-color: cadetblue;}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper .slide2 {background-color: darkgreen;}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper .slide3 {background-color: darkolivegreen;}
+#wrap .swiper-wrapper .graphic_group .graphic .swiper-wrapper .slide4 {background-color: darkslategrey;}
+#wrap .swiper-wrapper .graphic_group .graphic_page {
+    left: 0; top: -20px; bottom: auto;
+}
