@@ -1,0 +1,90 @@
+#wrap {min-width: 1200px;}
+#wrap header {
+    position: sticky; top: -50px; z-index: 999; left: 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+#wrap header,
+#wrap footer {
+    width: 100%; line-height: 100px; text-align: center; font-size: 2rem;
+    background:linear-gradient(90deg, #eee, #fff, #eee); color: #555;
+}
+#wrap main {}
+#wrap main #hero_wrap {}
+#wrap main #hero_wrap .ssf_hero {height: 90vh;}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper {}
+#wrap main #hero_wrap .ssf_hero .prev {transform: scaleX(-1);}
+#wrap main #hero_wrap .ssf_hero .prev,
+#wrap main #hero_wrap .ssf_hero .next {
+    background-image: url(../images/arrow.png);
+    background-size: contain;  
+}
+#wrap main #hero_wrap .ssf_hero .prev svg,
+#wrap main #hero_wrap .ssf_hero .next svg {color: #fff; display: none;}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide {
+    background-size: cover; background-position: center; 
+}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide a {
+    display: block; height: 100%; background: rgba(0,0,0,0.5);
+    text-align: center; 
+    display: flex; flex-flow: column nowrap; justify-content: center;
+}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide a * {color: #fff; line-height: 1.5;}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide a p {}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide a h1 {font-size: 1.4rem; font-weight: 700; margin:10px 0;}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .swiper-slide a h1+p {}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide1 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/WMBR/26/01/26/GM0026012639308_0_THNAIL_ORGINL_20260204170537489.jpg);}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide2 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/ORBR/25/08/14/GREP25081473801_0_THNAIL_ORGINL_20250814155522867.jpg);}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide3 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/8SBR/25/12/31/GM0025123105933_0_THNAIL_ORGINL_20260127102335610.jpg);}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide4 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/ORBR/26/02/24/GPPI26022481821_0_ORGINL_20260224112839696.jpg);}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide5 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/8SBR/26/01/02/GM0026010207259_0_THNAIL_ORGINL_20260112183718426.jpg);}
+#wrap main #hero_wrap .ssf_hero .swiper-wrapper .slide6 {background-image: url(https://img.ssfshop.com/cmd/LB_750x1000/src/https://img.ssfshop.com/goods/8SBR/26/01/16/GM0026011628730_0_THNAIL_ORGINL_20260311145330073.jpg);}
+#wrap main #brand_wrap {padding: 50px 0;}
+#wrap main #brand_wrap > h1 {text-align:center; margin:0 0 30px; font-size:1.2rem; font-weight:700;}
+#wrap main #brand_wrap .brand > * {width: 50%;}
+#wrap main #brand_wrap .brand {
+    display: flex;
+    gap: 20px;
+    width: 1200px; margin: 0 auto;
+}
+#wrap main #brand_wrap .brand .brand_bnr {
+    background-image: url(../images/bnr1.jpg); background-size: cover;
+    display: flex; flex-flow: row nowrap; justify-content: center; align-items: center; text-align: center;
+    height: 300px;
+}
+#wrap main #brand_wrap .brand .brand_bnr > a * {margin-bottom: 10px;}
+#wrap main #brand_wrap .brand .brand_bnr > a h1 {font-size: 1.2rem; font-weight: 700;}
+#wrap main #brand_wrap .brand .brand_bnr > a p {}
+#wrap main #brand_wrap .brand .brand_product {position: relative; display: flex; align-items: center;}
+#wrap main #brand_wrap .brand .brand_product .product {width: 95%;}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper {}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide .poto_like {position: relative; margin-bottom: 8px;}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide .poto_like a {}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide .poto_like .like {
+    width: 16px;
+    display: block;
+    position: absolute; right: 15px; bottom: 15px;
+}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide .poto_like a img {width: 100%;}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide > a {}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide > a .brand {font-weight: 600; font-size: 0.8rem;}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide > a h1 {margin: 6px 0;}
+#wrap main #brand_wrap .brand .brand_product .product .swiper-wrapper .swiper-slide > a .price {font-weight: 600;}
+#wrap main #brand_wrap .brand .brand_product .prev {left: -22px;}
+#wrap main #brand_wrap .brand .brand_product .next {right: -22px;}
+#wrap main #brand_wrap .brand .brand_product .prev, 
+#wrap main #brand_wrap .brand .brand_product .next {transform: scale(0.4); top: 40%;}
+#wrap main #brand_wrap .brand .brand_product .prev svg, 
+#wrap main #brand_wrap .brand .brand_product .next svg {color: #222;}
+/* HDEX 연습 */
+#wrap main #new_wrap {padding: 40px;}
+#wrap main #new_wrap h1 {}
+#wrap main #new_wrap .tab_menu {}
+#wrap main #new_wrap div .new_swiper {height: 623px;}
+#wrap main #new_wrap .new_swiper {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide .product {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide .product .photo {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide .product .photo img {width: 100%;}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide .product .price {}
+#wrap main #new_wrap .new_swiper .swiper-wrapper .swiper-slide .product span {}
